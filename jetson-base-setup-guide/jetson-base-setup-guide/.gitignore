@@ -1,0 +1,6 @@
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+jetson_system_info_*.txt
