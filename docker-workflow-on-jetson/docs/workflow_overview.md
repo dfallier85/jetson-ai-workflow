@@ -32,3 +32,12 @@ It helps separate:
 4. define device and display needs
 5. build a launch command or wrapper script
 6. validate before real use
+
+## Simple mindset
+
+Try to think of Docker like this:
+
+- the **host** owns the machine, storage, USB devices, and network
+- the **container** owns the software environment for the project
+
+That simple mental model helps a lot when something "exists on the Jetson" but is missing inside the container.

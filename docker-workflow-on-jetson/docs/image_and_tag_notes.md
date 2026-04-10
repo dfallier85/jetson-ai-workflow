@@ -28,3 +28,9 @@ If the workflow depends on one specific image, that should appear in:
 - README
 - run script
 - project template
+
+## Beginner-friendly note
+
+`my_image:latest` and `my_image:r36.4.7` are not the same thing.
+
+If you trained or tested in one image and later launch a different tag, the environment may behave differently even though the name looks familiar.

@@ -37,3 +37,13 @@ Container:
 - `/workspace/my_cv_project`
 
 Then your script should use container-visible paths, not host-only assumptions.
+
+## Beginner-friendly rule
+
+When debugging file paths, ask:
+
+1. where is the file on the Jetson host?
+2. where is that host folder mounted inside Docker?
+3. is the script using the **container** path or the **host** path?
+
+If the script uses a host-only path while running inside Docker, it will fail even though the file is "definitely on the machine."

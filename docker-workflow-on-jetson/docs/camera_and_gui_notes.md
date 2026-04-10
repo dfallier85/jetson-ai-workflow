@@ -30,3 +30,21 @@ Separate these two questions:
 - can the container display windows?
 
 They are not the same problem.
+
+## Beginner-friendly examples
+
+### Case 1: Camera problem
+Your script says it cannot open `/dev/video0`.
+
+Likely causes:
+- you forgot `--device /dev/video0`
+- the camera is actually `/dev/video1`
+- another program is already using the camera
+
+### Case 2: GUI problem
+The camera opens, but no OpenCV window appears.
+
+Likely causes:
+- DISPLAY was not passed
+- the container cannot access the host X server
+- you are running in a remote or headless session

@@ -33,3 +33,12 @@ A good workflow should survive more than one launch attempt.
 
 Test the exact launch script you plan to use later.
 Do not test one command and then demo a different one.
+
+## Beginner-friendly checklist
+
+Before saying "Docker is broken," verify:
+- the image name is correct
+- the tag is correct
+- the host folder exists
+- the mount path in the command is correct
+- the file path used inside the script matches the container path
